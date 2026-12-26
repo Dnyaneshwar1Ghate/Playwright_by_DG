@@ -3,4 +3,4 @@ function function1(name) {
 }
 
 function1("Dnyaneshwar");
-function1("Rahul");
+function1("Rahul1");
